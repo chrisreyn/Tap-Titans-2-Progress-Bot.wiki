@@ -167,6 +167,8 @@ Make a new issue here on github. Describe to me the following:
 
 - - - - -
 # **If all else fails**
+Delete the section of the code you know you don't want to happen. If you're not familiar with coding, do not delete the section header name itself (e.g. `:section`) and the `goto :section`s within it (and I guess the accompanying conditionals related to it) just to make sure the code isn't lost. For the more advanced coders, of course, you're free to delete the whole section, with header and exit points, just make sure to redirect other sections to the appropriate after-sections.
+
 to quote _djo_5296_ from https://www.elitepvpers.com/forum/mobile-games/4224861-tap-titans-2-advanced-clickbot-hiromacro-55.html#post36559927
 
 > To everyone:
