@@ -16,7 +16,6 @@ How to report new bugs
 IF ALL ELSE FAILS
 
 - - - - -
-***
 
 # **If you want to use `justUnlockSkills 1`**
 
