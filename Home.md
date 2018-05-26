@@ -99,7 +99,7 @@ sleep T
 What you can do:
 
 1.  change `sleep` value to a higher number
-Usually, `#btnDelay` should work, but the tradeoff is that it takes a horrible amount of time just to click a button. I do NOT recommend you use `#btnDelay` for the hero level up section as this will take forever. The current `sleep` time of 40 +/- 5 seems to work the fastest with the least errors
+Usually, `#btnDelay` should work (its in-code value is 150), but the tradeoff is that it takes a horrible amount of time just to click a button. I do NOT recommend you use `#btnDelay` for the hero level up section as this will take forever. The current `sleep` time of 40 +/- 5 seems to work the fastest with the least errors
 
 2. switch `touchPress` with the `touchDown` and `touchUp` combo or combine `touchDown` and `touchUp` into just `touchPress`
 
