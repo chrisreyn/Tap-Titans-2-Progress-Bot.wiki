@@ -13,7 +13,7 @@ Table of Contents:
 
  - [Code not leveling up skills that are running](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#code-not-leveling-up-skills-that-are-running)
 
- - [Something else happened in my code and is not found here on the FAQs](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#something-else-happened-in-my-code-and-is-not-found-here-on-the-faqs)
+ - [Bug not found in FAQs, Bug Reporting Guidelines](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#Bug-not-found-in-FAQs-Bug-Reporting-Guidelines)
 
  - [IF ALL ELSE FAILS](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#if-all-else-fails)
 
@@ -152,7 +152,7 @@ if you really do not want this function, look for
 change `getRGB #colorRed #colorGreen #colorBlue 459 755` to `#colorBlue = 0`
 
 - - - - -
-# **Something else happened in my code and is not found here on the FAQs**
+# **Bug not found in FAQs, Bug Reporting Guidelines**
 
 Make a new issue here on github. Describe to me the following:
 
@@ -167,7 +167,7 @@ Make a new issue here on github. Describe to me the following:
 
 - - - - -
 # **If all else fails**
-to quote from https://www.elitepvpers.com/forum/mobile-games/4224861-tap-titans-2-advanced-clickbot-hiromacro-55.html#post36559927
+to quote djo_5296 from https://www.elitepvpers.com/forum/mobile-games/4224861-tap-titans-2-advanced-clickbot-hiromacro-55.html#post36559927
 
 > To everyone:
 Something weird with hiro (or at least mine) because a lot of my code used to work, then at a random point, parts of it just stopped (especially the color detecting for skills) so I had to work around those and as such, maybe like tommy, parts of the code may not work as I intended them to as they do work for me now
