@@ -7,15 +7,15 @@ I hope you are using Memu instead of Nox. Nox has memory issues that have someth
 
 Table of Contents:
 
- - [If you want to use `#justUnlockSkills 1`](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#if-you-want-to-use-justunlockskills-1)
+ - [If you want to use `#justUnlockSkills 1`](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#if-you-want-to-use-justunlockskills-1)
 
- - [Buttons aren't being clicked properly](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#buttons-arent-being-clicked-properly)
+ - [Buttons aren't being clicked properly](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#buttons-arent-being-clicked-properly)
 
- - [Code not leveling up skills that are running](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#code-not-leveling-up-skills-that-are-running)
+ - [Code not leveling up skills that are running](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#code-not-leveling-up-skills-that-are-running)
 
- - [Bug not found in FAQs, Bug Reporting Guidelines](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#bug-not-found-in-faqs-bug-reporting-guidelines)
+ - [Bug not found in FAQs, Bug Reporting Guidelines](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#bug-not-found-in-faqs-bug-reporting-guidelines)
 
- - [IF ALL ELSE FAILS](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#if-all-else-fails)
+ - [IF ALL ELSE FAILS](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#if-all-else-fails)
 
 - - - - -
 
