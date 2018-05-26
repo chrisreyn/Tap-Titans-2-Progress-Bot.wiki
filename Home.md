@@ -104,7 +104,7 @@ Usually, `#btnDelay` should work (its in-code value is 150), but the tradeoff is
 2. switch `touchPress` with the `touchDown` and `touchUp` combo or combine `touchDown` and `touchUp` into just `touchPress`
 
 3. use erratic values for the `sleep` timers in between touch commands
-an example is found in the code below. notice how the `sleep` durations are different. In my runs, this only results to 3 successful taps. It _could_ mean it's related to the number of `sleep` present
+An example is found in the code below. Notice how the `sleep` durations are different. In my runs, this only results to 3 successful taps. It _could_ mean it's related to the number of `sleep` present
 ```
 touchPress 0 415 750
 sleep 34
