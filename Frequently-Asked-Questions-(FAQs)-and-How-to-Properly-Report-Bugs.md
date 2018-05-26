@@ -1,19 +1,21 @@
 last updated: May 26 (formatting)
 
 # First thing's first.
+**Do NOT use Nox. Switch to Memu.**
+
 I hope you are using Memu instead of Nox. Nox has memory issues that have something to do with HiroMacro and Nox Android 5 compatibility.
 
 Table of Contents:
 
-If you want to use justUnlockSkills 1
+ - [If you want to use `#justUnlockSkills 1`](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#if-you-want-to-use-justunlockskills-1)
 
-Buttons aren't being clicked properly
+ - [Buttons aren't being clicked properly](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#buttons-arent-being-clicked-properly)
 
-Code not leveling up skills that are running
+ - [Code not leveling up skills that are running](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#code-not-leveling-up-skills-that-are-running)
 
-How to report new bugs
+ - [Something else happened in my code and is not found here on the FAQs](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#something-else-happened-in-my-code-and-is-not-found-here-on-the-faqs)
 
-IF ALL ELSE FAILS
+ - [IF ALL ELSE FAILS](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#if-all-else-fails)
 
 - - - - -
 
@@ -70,9 +72,14 @@ goto :endLvlSkill
 `touchPress`, `touchDown`, and `touchUp` usually have an accompanying `sleep T`
 
 Z is for hold; set Z to 1 if you want it to be held. Set to 0 if just a normal tap
+
 X is for X coordinate
+
 Y is for Y coordinate
+
 T is for any number usually 50 at most
+
+**Code format/syntax:**
 
 touchPress format:
 ```
@@ -152,7 +159,7 @@ Make a new issue here on github. Describe to me the following:
 - [ ] Are you using Memu instead of Nox?
   - Apparently, Nox and Memu don't play scripts the same way, but since Memu has better memory handling, use Memu first if the script works there.
 - [ ] What was supposed to happen in the script? What problem are you encountering?
-- [ ] What was the last thing that happens before this problem? Was it upgrading heroes or sword master? Was it trying to scroll down/up?
+- [ ] What were the last things the code was trying to do before this problem? Was it upgrading heroes or sword master? Was it trying to scroll down/up?
 - [ ] Mention the script version by stating the latest date found at the top of the code
 - [ ] Mention other things you think I should know about or something that happened that normally doesn't
   - examples: "I think it kept clicking this area", "I encounter this problem only after CQ", etc.
