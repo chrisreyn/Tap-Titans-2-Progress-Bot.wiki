@@ -13,7 +13,7 @@ Table of Contents:
 
  - [Code not leveling up skills that are running](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#code-not-leveling-up-skills-that-are-running)
 
- - [Bug not found in FAQs, Bug Reporting Guidelines](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#Bug-not-found-in-FAQs-Bug-Reporting-Guidelines)
+ - [Bug not found in FAQs, Bug Reporting Guidelines](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#bug-not-found-in-faqs-bug-reporting-guidelines)
 
  - [IF ALL ELSE FAILS](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki/Frequently-Asked-Questions-(FAQs)-and-How-to-Properly-Report-Bugs#if-all-else-fails)
 
