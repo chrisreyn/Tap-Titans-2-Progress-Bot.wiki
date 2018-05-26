@@ -15,6 +15,8 @@ Table of Contents:
 
  - [Bug not found in FAQs, Bug Reporting Guidelines](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#bug-not-found-in-faqs-bug-reporting-guidelines)
 
+ - [Setting is off, but it still runs](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#setting-is-off-but-it-still-runs)
+
  - [IF ALL ELSE FAILS](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#if-all-else-fails)
 
 - - - - -
@@ -166,8 +168,15 @@ Make a new issue here on github. Describe to me the following:
 - [ ] You can also speculate/suggest how I can edit the code to fix your problem
 
 - - - - -
-# **If all else fails**
+# **Setting is off, but it still runs**
+> most notable recently with `#intervalHS 0` and/or `#skipHS 1`
+
 Delete the section of the code you know you don't want to happen. If you're not familiar with coding, do not delete the section header name itself (e.g. `:section`) and the `goto :section`s within it (and I guess the accompanying conditionals related to it) just to make sure the code isn't lost. For the more advanced coders, of course, you're free to delete the whole section, with header and exit points, just make sure to redirect other sections to the appropriate after-sections.
+
+Report and post an issue according the guidelines just above this. If you can think of workarounds for me as well, that would be lovely.
+
+- - - - -
+# **If all else fails**
 
 to quote _djo_5296_ from https://www.elitepvpers.com/forum/mobile-games/4224861-tap-titans-2-advanced-clickbot-hiromacro-55.html#post36559927
 
