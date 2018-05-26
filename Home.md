@@ -1,6 +1,6 @@
-last updated: May 26 (formatting)
-
-# First thing's first.
+> last updated: May 26 (formatting)
+# _Frequently Asked Questions (FAQs), and How to Properly Report Bugs_
+## First thing's first:
 **Do NOT use Nox. Switch to Memu.**
 
 I hope you are using Memu instead of Nox. Nox has memory issues that have something to do with HiroMacro and Nox Android 5 compatibility.
