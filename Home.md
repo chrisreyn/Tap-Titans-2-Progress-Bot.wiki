@@ -183,3 +183,7 @@ to quote _djo_5296_ from https://www.elitepvpers.com/forum/mobile-games/4224861-
 
 > To everyone:
 Something weird with hiro (or at least mine) because a lot of my code used to work, then at a random point, parts of it just stopped (especially the color detecting for skills) so I had to work around those and as such, maybe like tommy, parts of the code may not work as I intended them to as they do work for me now
+
+One day, your code could just stop working properly, whether you edited anything OR NOT. It's batshit weird and I've gone crazy a few times solving invisible bugs. Then when I don't change anything, it suddenly works again??? **I'm sorry, but if the code doesn't work for you, it doesn't work you.**
+
+Hiro is a sub-optimal, not 100% reliable coding/script running platform. It has "hidden" limitations like nested conditions can't be too nested (and idek what the limit is since some sections can have 4 nested conditions but some won't work if it has just 3). Don't make it any worse for me to chase invisible/fake bugs because it's probably just Hiro being inefficient and fucking with us. This is why I want people to report bugs and not whine about them because I can't even tell if they're real solvable problems with my code.
