@@ -5,11 +5,7 @@
 
 I hope you are using Memu instead of Nox. Nox has memory issues that have something to do with HiroMacro and Nox Android 5 compatibility. This disclaimer was made back in May 26, 2018, so unless Nox has had updates and someone tells me it works, don't use Nox
 
-## Secondly:
-
-Tbh, just read the last section of this FAQ, but do read through the Table of Contents just below this~
-
-Table of Contents:
+# Table of Contents:
 
  - [If you want to use `#justUnlockSkills 1`](https://github.com/chrisreyn/Tap-Titans-2-Progress-Bot/wiki#if-you-want-to-use-justunlockskills-1)
 
