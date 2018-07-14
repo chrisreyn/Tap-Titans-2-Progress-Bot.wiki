@@ -1,5 +1,5 @@
 > last updated: May 26 (formatting)
-# _Frequently Asked Questions (FAQs), and How to Properly Report Bugs_
+# _Frequently Asked Questions (FAQs) and How to Properly Report Bugs_
 ## First thing's first:
 **Do NOT use Nox. Switch to Memu.**
 
