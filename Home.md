@@ -3,7 +3,11 @@
 ## First thing's first:
 **Do NOT use Nox. Switch to Memu.**
 
-I hope you are using Memu instead of Nox. Nox has memory issues that have something to do with HiroMacro and Nox Android 5 compatibility.
+I hope you are using Memu instead of Nox. Nox has memory issues that have something to do with HiroMacro and Nox Android 5 compatibility. This disclaimer was made back in May 26, 2018, so unless Nox has had updates and someone tells me it works, don't use Nox
+
+## Secondly:
+
+Tbh, just read the last section of this FAQ, but do read through the Table of Contents just below this~
 
 Table of Contents:
 
@@ -179,6 +183,8 @@ Make a new issue here on github. Describe to me the following:
 
 # **If all else fails**
 
+Restart your emulator/Hiro/TT2. Maybe your emulator is just slumped with its own processes from running the game and script for quite a while, so running from a fresh instance could maybe do the trick. Works for me~
+
 to quote _djo_5296_ from https://www.elitepvpers.com/forum/mobile-games/4224861-tap-titans-2-advanced-clickbot-hiromacro-55.html#post36559927
 
 > To everyone:
@@ -187,3 +193,7 @@ Something weird with hiro (or at least mine) because a lot of my code used to wo
 One day, your code could just stop working properly, whether you edited anything OR NOT. It's batshit weird and I've gone crazy a few times solving invisible bugs. Then when I don't change anything, it suddenly works again??? **I'm sorry, but if the code doesn't work for you, it doesn't work you.**
 
 Hiro is a sub-optimal, not 100% reliable coding/script running platform. It has "hidden" limitations like nested conditions can't be too nested (and idek what the limit is since some sections can have 4 nested conditions but some won't work if it has just 3). Don't make it any worse for me to chase invisible/fake bugs because it's probably just Hiro being inefficient and fucking with us. This is why I want people to report bugs and not whine about them because I can't even tell if they're real solvable problems with my code.
+
+Incidentally, our machines can have its own hiccups depending on how beefy your computer is. Aside from lags, do expect more false-positives when the script runs on weaker computers. When the script fails to open menus/click buttons, this is probably it. It should work on the next time it runs that part. Hopefully. lol
+
+Again, I upload my codes as how I use them (so yes, this works for me). But to note, after all the revisions I've done on Tune389's code, low MS scripters may have a hard time finding the right settings for them. The settings are more lenient to be changed for users who are able to max level their skills from a fresh prestige, but as long as you understand (HiroMacro) coding, shouldn't matter much how high/low your MS is when using this.
